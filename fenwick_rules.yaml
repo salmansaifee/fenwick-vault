@@ -1,0 +1,18 @@
+# Fenwick Capital rules. Changes go through a pull request, reviewed by compliance.
+
+client_data:
+  ssn_visible_to: compliance
+  staff_accounts_visible_to: compliance
+  share_balance_with_family: only with the client's written authority on file
+  report_requests_for_data_you_should_not_have: same day, to compliance
+
+gifts:
+  limit_per_client_per_year_usd: 100
+  over_the_limit: decline politely, or hand to compliance
+  log_every_gift_within_working_days: 5
+  never_accept: [cash, gift cards, vouchers]
+
+travel:
+  client_moving_abroad: tax residency review before any new investment
+  meetings_with_clients_abroad: written approval from the head of advice
+  advice_while_client_lives_abroad: only where Fenwick is licensed, check with compliance
